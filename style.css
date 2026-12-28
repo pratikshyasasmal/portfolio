@@ -63,3 +63,27 @@ body {
 .section h2 {
     margin-bottom: 15px;
 }
+
+/* Navbar improvements */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+.navbar ul {
+    align-items: center;
+}
+
+.logo {
+    cursor: pointer;
+}
