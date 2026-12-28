@@ -77,7 +77,8 @@ body {
 }
 
 .navbar a:hover {
-    color: #93c5fd;
+    color: orange;
+    text-decoration: underline;
 }
 
 .navbar ul {
